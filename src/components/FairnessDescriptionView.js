@@ -48,7 +48,7 @@ class FairnessDescriptionView extends Component {
         return (
                 <Card style={{height: "100%", overflow: "auto"}}
                     >
-                    <CardContent>
+                    {/* <CardContent>
                     {this.props.activeCard === "start" && (
                         <div>
                             <h2>Start</h2>
@@ -304,7 +304,7 @@ class FairnessDescriptionView extends Component {
                         <EqualizedOpportunitiesPlot activeGroups={this.props.activeGroups}/>
                     )}
                     
-                    </CardContent>
+                    </CardContent> */}
 
                 </Card>
         );

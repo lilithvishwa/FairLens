@@ -310,40 +310,7 @@ class GroupSuggestions extends Component {
       ));
 
       return (
-        <Paper className={classes.paper}>
-          <div className={classes.header}>
-            <FormControl>
-              <Select value={0} onChange={this.changeView}>
-                <MenuItem value={0}>Suggested Subgroups</MenuItem>
-                <MenuItem value={1}>Similar Subgroups</MenuItem>
-              </Select>
-            </FormControl>
-            <div className={classes.settings}>
-              <Typography variant="body1" className={classes.sortText}>
-                Sort by:
-              </Typography>
-              <FormControl>
-                <Select value={this.state.sort} onChange={this.changeSort}>
-                  {METRICS.map(m => (
-                    <MenuItem key={m.label} value={m.value}>{m.label}</MenuItem>
-                  ))}
-                </Select>
-              </FormControl>
-              <div className={classes.paging}>
-                <ChevronLeft onClick={this.pageLeft} />
-                <Typography variant="body1">
-                  {this.state.page * 2 + 1} -{" "}
-                  {this.state.page * 2 + 2 > this.props.clusters.length
-                    ? this.props.clusters.length
-                    : this.state.page * 2 + 2}
-                </Typography>
-                <ChevronRight onClick={this.pageRight} />
-              </div>
-            </div>
-          </div>
-          <Divider className={classes.headerDivider} />
-          <div className={classes.cards}>{cards}</div>
-        </Paper>
+        <div></div>
       );
     }
   }
